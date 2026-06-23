@@ -1,4 +1,4 @@
-﻿name: mobile
+name: mobile
 description: Production Flutter app template
 version: 1.0.0+1
 publish_to: none
@@ -24,7 +24,7 @@ dev_dependencies:
   bloc_tools: ^0.1.0-dev.24
   flutter_test:
     sdk: flutter
-  marionette_mcp: ^0.5.0
+  marionette_mcp: ^0.6.0
   mocktail: ^1.0.5
   very_good_analysis: ^10.2.0
 
