@@ -1,4 +1,4 @@
-﻿name: mobile
+name: mobile
 description: Production Flutter app template
 version: 1.0.0+1
 publish_to: none
@@ -15,7 +15,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   go_router: ^17.2.3
-  intl: ^0.20.2
+  intl: ^0.20.3
   marionette_flutter: ^0.5.0
 
 dev_dependencies:
